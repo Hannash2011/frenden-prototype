@@ -1,0 +1,156 @@
+window.frenDenCategoryUsers = {
+
+    // COFFEE & WALK
+
+    "coffee-walk/coffee": [
+        "anna", "emma", "lucas", "sofia", "daniel"
+    ],
+
+    "coffee-walk/walks": [
+        "anna", "daniel", "noah", "alex", "nina"
+    ],
+
+    "coffee-walk/city-walks": [
+        "lucas", "daniel", "ethan", "nina", "alex"
+    ],
+
+    "coffee-walk/park-walks": [
+        "anna", "noah", "alex", "mia", "nina"
+    ],
+
+    "coffee-walk/dog-walks": [
+        "alex", "noah", "mia", "nina", "ethan"
+    ],
+
+    "coffee-walk/shopping": [
+        "emma", "clara", "lily", "sofia", "olivia"
+    ],
+
+    "coffee-walk/breakfast": [
+        "emma", "olivia", "clara", "lily", "anna"
+    ],
+
+    "coffee-walk/photo-walks": [
+        "mia", "clara", "ethan", "alex", "nina"
+    ],
+
+    "coffee-walk/desserts": [
+        "lily", "emma", "clara", "olivia", "sofia"
+    ],
+
+    "coffee-walk/sunset-walks": [
+        "alex", "nina", "noah", "mia", "daniel"
+    ],
+
+    "coffee-walk/sunrise-walks": [
+        "emma", "anna", "olivia", "lucas", "ethan"
+    ],
+
+    "coffee-walk/coffee-books": [
+        "olivia", "anna", "sofia", "clara", "emma"
+    ],
+
+
+    // SPORT
+
+    "sport/gym": [
+        "anna", "emma", "lucas", "sofia", "daniel"
+    ],
+
+    "sport/yoga-pilates": [
+        "emma", "anna", "olivia", "clara", "mia"
+    ],
+
+    "sport/group-workouts": [
+        "emma", "clara", "lily", "olivia", "sofia"
+    ],
+
+    "sport/running": [
+        "daniel", "lucas", "noah", "alex", "ethan"
+    ],
+
+    "sport/racket-sports": [
+        "lucas", "daniel", "alex", "nina", "ethan"
+    ],
+
+    "sport/group-sports": [
+        "noah", "alex", "daniel", "ethan", "lucas"
+    ],
+
+    "sport/cycling": [
+        "noah", "lucas", "mia", "alex", "nina"
+    ],
+
+    "sport/swimming": [
+        "anna", "emma", "mia", "olivia", "clara"
+    ],
+
+    "sport/hiking": [
+        "noah", "alex", "nina", "mia", "daniel"
+    ],
+
+    "sport/other-sports": [
+        "sofia", "ethan", "lily", "olivia", "clara"
+    ],
+
+
+    // ENTERTAINMENT
+
+    "entertainment/cinema": [
+        "anna", "emma", "lucas", "sofia", "daniel"
+    ],
+
+    "entertainment/concerts-live-music": [
+        "emma", "olivia", "clara", "lily", "sofia"
+    ],
+
+    "entertainment/spa-wellness": [
+        "anna", "emma", "olivia", "clara", "mia"
+    ],
+
+    "entertainment/karaoke": [
+        "lily", "sofia", "emma", "daniel", "lucas"
+    ],
+
+    "entertainment/bowling-billiards": [
+        "lucas", "daniel", "alex", "nina", "ethan"
+    ],
+
+    "entertainment/theatre-musicals": [
+        "olivia", "anna", "clara", "sofia", "emma"
+    ],
+
+    "entertainment/festivals": [
+        "mia", "clara", "ethan", "alex", "nina"
+    ],
+
+    "entertainment/museums-exhibitions": [
+        "olivia", "anna", "sofia", "clara", "emma"
+    ],
+
+    "entertainment/stand-up-comedy": [
+        "daniel", "lucas", "noah", "alex", "ethan"
+    ],
+
+    "entertainment/nightclubs": [
+        "lily", "sofia", "emma", "mia", "clara"
+    ],
+
+    "entertainment/escape-rooms": [
+        "lucas", "daniel", "noah", "nina", "ethan"
+    ],
+
+    "entertainment/events-shows": [
+        "anna", "emma", "olivia", "mia", "clara"
+    ],
+
+    "entertainment/dance-events": [
+        "lily", "sofia", "emma", "olivia", "mia"
+    ],
+
+    "entertainment/other": [
+        "noah", "alex", "nina", "ethan", "daniel"
+    ]
+
+};
+

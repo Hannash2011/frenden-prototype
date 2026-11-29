@@ -1,0 +1,229 @@
+window.frenDenCategories = {
+
+    "coffee-walk": {
+        title: "Coffee & Walk",
+        url: "coffee-walk.html",
+        subcategories: {
+            "coffee": {
+                title: "Coffee",
+                description: "Find people for coffee and good conversations."
+            },
+            "walks": {
+                title: "Walks",
+                description: "Find company for relaxed walks and fresh air."
+            },
+            "city-walks": {
+                title: "City Walks",
+                description: "Explore the city and discover interesting places."
+            },
+            "park-walks": {
+                title: "Park Walks",
+                description: "Enjoy green spaces and peaceful walks."
+            },
+            "dog-walks": {
+                title: "Dog Walks",
+                description: "Meet dog lovers and find company for your walks."
+            },
+            "shopping": {
+                title: "Shopping",
+                description: "Find someone to explore shops and discover new places."
+            },
+            "breakfast": {
+                title: "Breakfast",
+                description: "Start the day with good food and friendly company."
+            },
+            "photo-walks": {
+                title: "Photo Walks",
+                description: "Explore interesting places and share creative ideas."
+            },
+            "desserts": {
+                title: "Desserts",
+                description: "Discover sweet places and enjoy a little break."
+            },
+            "sunset-walks": {
+                title: "Sunset Walks",
+                description: "Enjoy evening views and peaceful walks."
+            },
+            "sunrise-walks": {
+                title: "Sunrise Walks",
+                description: "Start early and enjoy the quiet morning."
+            },
+            "coffee-books": {
+                title: "Coffee & Books",
+                description: "Meet fellow book lovers for coffee and conversation."
+            }
+        }
+    },
+
+    "sport": {
+        title: "Sport",
+        url: "sport.html",
+        subcategories: {
+            "gym": {
+                title: "Gym",
+                description: "Find company for gym sessions and fitness training."
+            },
+            "yoga-pilates": {
+                title: "Yoga & Pilates",
+                description: "Find people to practice yoga, Pilates and stretching."
+            },
+            "group-workouts": {
+                title: "Group Workouts",
+                description: "Join group fitness classes and exercise together."
+            },
+            "running": {
+                title: "Running",
+                description: "Find running partners and enjoy outdoor training."
+            },
+            "racket-sports": {
+                title: "Racket Sports",
+                description: "Find partners for tennis, badminton and table tennis."
+            },
+            "group-sports": {
+                title: "Group Sports",
+                description: "Find teams and people for group sports and games."
+            },
+            "cycling": {
+                title: "Cycling",
+                description: "Find company for bike rides and cycling routes."
+            },
+            "swimming": {
+                title: "Swimming",
+                description: "Find swimming partners and enjoy training together."
+            },
+            "hiking": {
+                title: "Hiking",
+                description: "Find company for hikes, trails and outdoor adventures."
+            },
+            "other-sports": {
+                title: "Other Sports",
+                description: "Discover other sports and find people to enjoy them with."
+            }
+        }
+    },
+
+    "entertainment": {
+        title: "Entertainment",
+        url: "entertainment.html",
+        subcategories: {
+            "cinema": {
+                title: "Cinema",
+                description: "Find company for movies, cinema evenings and film nights."
+            },
+            "concerts-live-music": {
+                title: "Concerts & Live Music",
+                description: "Find people to enjoy concerts and live music together."
+            },
+            "spa-wellness": {
+                title: "Spa & Wellness",
+                description: "Find company for spa days, saunas and wellness experiences."
+            },
+            "karaoke": {
+                title: "Karaoke",
+                description: "Find people to sing, have fun and enjoy karaoke together."
+            },
+            "bowling-billiards": {
+                title: "Bowling & Billiards",
+                description: "Find partners for bowling, billiards and friendly games."
+            },
+            "theatre-musicals": {
+                title: "Theatre & Musicals",
+                description: "Find company for theatre performances and musicals."
+            },
+            "festivals": {
+                title: "Festivals",
+                description: "Discover festivals and enjoy special events together."
+            },
+            "museums-exhibitions": {
+                title: "Museums & Exhibitions",
+                description: "Explore museums, art exhibitions and cultural places together."
+            },
+            "stand-up-comedy": {
+                title: "Stand-up Comedy",
+                description: "Find company for comedy shows and stand-up evenings."
+            },
+            "nightclubs": {
+                title: "Nightclubs",
+                description: "Find people for dancing and nights out."
+            },
+            "escape-rooms": {
+                title: "Escape Rooms",
+                description: "Find a team for puzzles, challenges and escape room adventures."
+            },
+            "events-shows": {
+                title: "Events & Shows",
+                description: "Discover interesting events, performances and special shows."
+            },
+            "dance-events": {
+                title: "Dance & Dance Events",
+                description: "Find company for dancing and dance events."
+            },
+            "other": {
+                title: "Other",
+                description: "Find company for other entertainment activities and experiences."
+            }
+        }
+    },
+
+    "food": {
+        title: "Food",
+        url: "food.html",
+        subcategories: {}
+    },
+
+    "talk": {
+        title: "Talk",
+        url: "talk.html",
+        subcategories: {}
+    },
+
+    "pets": {
+        title: "Pets",
+        url: "pets.html",
+        subcategories: {}
+    },
+
+    "parents": {
+        title: "Parents",
+        url: "parents.html",
+        subcategories: {}
+    },
+
+    "creativity": {
+        title: "Creativity",
+        url: "creativity.html",
+        subcategories: {}
+    },
+
+    "music": {
+        title: "Music",
+        url: "music.html",
+        subcategories: {}
+    },
+
+    "games": {
+        title: "Games",
+        url: "games.html",
+        subcategories: {}
+    },
+
+    "nature": {
+        title: "Nature",
+        url: "nature.html",
+        subcategories: {}
+    },
+
+    "travel": {
+        title: "Travel",
+        url: "travel.html",
+        subcategories: {}
+    },
+
+    "other": {
+        title: "Other",
+        url: "other.html",
+        subcategories: {}
+    }
+
+};
+
