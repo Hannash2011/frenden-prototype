@@ -150,7 +150,24 @@ window.frenDenCategoryUsers = {
 
     "entertainment/other": [
         "noah", "alex", "nina", "ethan", "daniel"
-    ]
+    ],
+    // TRAVEL
+
+    "travel/beach-holidays": ["anna", "emma", "sofia", "mia", "olivia"],
+    "travel/international-travel": ["lucas", "daniel", "noah", "alex", "nina"],
+    "travel/shopping-food-getaways": ["emma", "clara", "lily", "sofia", "olivia"],
+    "travel/spa-wellness-retreats": ["anna", "emma", "olivia", "clara", "mia"],
+    "travel/food-wine-tours": ["sofia", "emma", "lucas", "clara", "lily"],
+    "travel/multi-country-cruises": ["daniel", "noah", "alex", "nina", "ethan"],
+    "travel/surf-yoga-retreats": ["mia", "anna", "emma", "olivia", "clara"],
+    "travel/road-trips": ["lucas", "daniel", "noah", "alex", "ethan"],
+    "travel/festival-concert-trips": ["lily", "sofia", "emma", "mia", "clara"],
+    "travel/yachting": ["alex", "nina", "noah", "daniel", "lucas"],
+    "travel/ski-trips": ["ethan", "lucas", "daniel", "noah", "alex"],
+    "travel/safari-expeditions": ["mia", "nina", "ethan", "alex", "noah"],
+    "travel/city-breaks": ["anna", "olivia", "clara", "emma", "sofia"],
+    "travel/hiking-glamping": ["noah", "alex", "nina", "mia", "daniel"]
+
 
 };
 

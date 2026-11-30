@@ -216,8 +216,67 @@ window.frenDenCategories = {
     "travel": {
         title: "Travel",
         url: "travel.html",
-        subcategories: {}
+        subcategories: {
+            "beach-holidays": {
+                title: "Beach Holidays",
+                description: "Find company for beach holidays, seaside resorts and relaxing stays in hotels or holiday rentals."
+            },
+            "international-travel": {
+                title: "International Travel",
+                description: "Discover new countries, cultures and places with people who love travelling abroad."
+            },
+            "shopping-food-getaways": {
+                title: "Shopping & Food Getaways",
+                description: "Enjoy shopping trips, local cuisine and exciting weekend getaways in different countries."
+            },
+            "spa-wellness-retreats": {
+                title: "Spa & Wellness Retreats",
+                description: "Find company for spa holidays, thermal springs and wellness retreats."
+            },
+            "food-wine-tours": {
+                title: "Food & Wine Tours",
+                description: "Explore local flavours, culinary destinations and wine regions together."
+            },
+            "multi-country-cruises": {
+                title: "Multi-Country Cruises",
+                description: "Discover several countries on a cruise and enjoy travelling by sea."
+            },
+            "surf-yoga-retreats": {
+                title: "Surf & Yoga Retreats",
+                description: "Find company for surf camps, ocean adventures and yoga retreats by the sea."
+            },
+            "road-trips": {
+                title: "Road Trips",
+                description: "Explore scenic routes, beautiful landscapes and exciting destinations by car."
+            },
+            "festival-concert-trips": {
+                title: "Festival & Concert Trips",
+                description: "Travel together to music festivals, concerts and unforgettable live events."
+            },
+            "yachting": {
+                title: "Yachting",
+                description: "Discover beautiful coastlines and enjoy sailing and yachting adventures."
+            },
+            "ski-trips": {
+                title: "Ski Trips",
+                description: "Find company for ski holidays, snowboarding and mountain adventures."
+            },
+            "safari-expeditions": {
+                title: "Safari & Expeditions",
+                description: "Explore wildlife, remote destinations and extraordinary expedition experiences."
+            },
+            "city-breaks": {
+                title: "City Breaks",
+                description: "Enjoy short city getaways with walks, museums, cafés and photography spots."
+            },
+            "hiking-glamping": {
+                title: "Hiking & Glamping",
+                description: "Find company for hiking adventures, nature escapes and comfortable camping."
+            }
+        }
     },
+
+
 
     "other": {
         title: "Other",
