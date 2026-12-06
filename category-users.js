@@ -151,6 +151,15 @@ window.frenDenCategoryUsers = {
     "entertainment/other": [
         "noah", "alex", "nina", "ethan", "daniel"
     ],
+
+
+    "entertainment/board-games-game-nights": [
+        "lucas", "emma", "daniel", "clara", "noah"
+    ],
+
+    "entertainment/workshops-creative-events": [
+        "mia", "olivia", "lily", "ethan", "sofia"
+    ],
     // TRAVEL
 
     "travel/beach-holidays": ["anna", "emma", "sofia", "mia", "olivia"],
