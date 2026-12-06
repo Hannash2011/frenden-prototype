@@ -166,7 +166,59 @@ window.frenDenCategoryUsers = {
     "travel/ski-trips": ["ethan", "lucas", "daniel", "noah", "alex"],
     "travel/safari-expeditions": ["mia", "nina", "ethan", "alex", "noah"],
     "travel/city-breaks": ["anna", "olivia", "clara", "emma", "sofia"],
-    "travel/hiking-glamping": ["noah", "alex", "nina", "mia", "daniel"]
+    "travel/hiking-glamping": ["noah", "alex", "nina", "mia", "daniel"],
+    // LEARNING & KNOWLEDGE
+
+    "learning/language-exchange": [
+        "anna", "emma", "lucas", "sofia", "daniel"
+    ],
+
+    "learning/study-partners": [
+        "olivia", "clara", "lily", "ethan", "nina"
+    ],
+
+    "learning/online-learning": [
+        "emma", "lucas", "noah", "mia", "alex"
+    ],
+
+    "learning/science-technology": [
+        "daniel", "ethan", "alex", "nina", "noah"
+    ],
+
+    "learning/history-culture": [
+        "anna", "olivia", "sofia", "clara", "lucas"
+    ],
+
+    "learning/skill-sharing": [
+        "mia", "lily", "emma", "daniel", "ethan"
+    ],
+
+
+    // VOLUNTEERING & CAUSES
+
+    "volunteering/animal-welfare": [
+        "mia", "alex", "nina", "olivia", "noah"
+    ],
+
+    "volunteering/environmental-projects": [
+        "noah", "alex", "ethan", "mia", "daniel"
+    ],
+
+    "volunteering/community-volunteering": [
+        "anna", "emma", "clara", "lucas", "sofia"
+    ],
+
+    "volunteering/charity-fundraising": [
+        "olivia", "clara", "lily", "anna", "sofia"
+    ],
+
+    "volunteering/helping-people": [
+        "emma", "anna", "daniel", "mia", "olivia"
+    ],
+
+    "volunteering/social-initiatives": [
+        "lucas", "ethan", "nina", "alex", "lily"
+    ]
 
 
 };

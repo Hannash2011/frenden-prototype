@@ -278,11 +278,74 @@ window.frenDenCategories = {
 
 
 
+    "learning": {
+        title: "Learning & Knowledge",
+        url: "learning.html",
+        subcategories: {
+            "language-exchange": {
+                title: "Language Exchange",
+                description: "Meet people to practice languages and learn from each other."
+            },
+            "study-partners": {
+                title: "Study Partners",
+                description: "Find study partners and learn together."
+            },
+            "online-learning": {
+                title: "Online Courses & Learning",
+                description: "Discover online courses and share learning experiences."
+            },
+            "science-technology": {
+                title: "Science & Technology",
+                description: "Connect with curious minds interested in science and technology."
+            },
+            "history-culture": {
+                title: "History & Culture",
+                description: "Explore history, traditions and different cultures together."
+            },
+            "skill-sharing": {
+                title: "Skill Sharing",
+                description: "Share your knowledge, learn practical skills and exchange experience."
+            }
+        }
+    },
+
+    "volunteering": {
+        title: "Volunteering & Causes",
+        url: "volunteering.html",
+        subcategories: {
+            "animal-welfare": {
+                title: "Animal Welfare",
+                description: "Connect with people who care about animal welfare and protection."
+            },
+            "environmental-projects": {
+                title: "Environmental Projects",
+                description: "Join people interested in protecting nature and the environment."
+            },
+            "community-volunteering": {
+                title: "Community Volunteering",
+                description: "Take part in local projects and help your community."
+            },
+            "charity-fundraising": {
+                title: "Charity & Fundraising",
+                description: "Meet people who support charitable projects and fundraising."
+            },
+            "helping-people": {
+                title: "Helping People",
+                description: "Connect with people who want to support and help others."
+            },
+            "social-initiatives": {
+                title: "Social Initiatives",
+                description: "Discover meaningful initiatives and make a positive difference together."
+            }
+        }
+    },
+
     "other": {
         title: "Other",
         url: "other.html",
         subcategories: {}
     }
+
 
 };
 
