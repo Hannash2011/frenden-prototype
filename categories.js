@@ -158,6 +158,17 @@ window.frenDenCategories = {
                 title: "Dance & Dance Events",
                 description: "Find company for dancing and dance events."
             },
+
+            "board-games-game-nights": {
+                title: "Board Games & Game Nights",
+                description: "Find people for board games, game nights, quizzes and tabletop role-playing games."
+            },
+
+            "workshops-creative-events": {
+                title: "Workshops & Creative Events",
+                description: "Discover creative workshops, art sessions and hands-on events to try something new together."
+            },
+
             "other": {
                 title: "Other",
                 description: "Find company for other entertainment activities and experiences."
