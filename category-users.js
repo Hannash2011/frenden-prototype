@@ -163,6 +163,8 @@ window.frenDenCategoryUsers = {
     // TRAVEL
 
     "travel/beach-holidays": ["anna", "emma", "sofia", "mia", "olivia"],
+    "travel/domestic-trips": ["anna", "olivia", "clara", "lucas", "noah"],
+    "travel/backpacking-adventure-travel": ["daniel", "alex", "nina", "ethan", "mia"],
     "travel/international-travel": ["lucas", "daniel", "noah", "alex", "nina"],
     "travel/shopping-food-getaways": ["emma", "clara", "lily", "sofia", "olivia"],
     "travel/spa-wellness-retreats": ["anna", "emma", "olivia", "clara", "mia"],
