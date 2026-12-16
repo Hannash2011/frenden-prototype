@@ -175,55 +175,6 @@ window.frenDenCategories = {
             }
         }
     },
-
-    "food": {
-        title: "Food",
-        url: "food.html",
-        subcategories: {}
-    },
-
-    "talk": {
-        title: "Talk",
-        url: "talk.html",
-        subcategories: {}
-    },
-
-    "pets": {
-        title: "Pets",
-        url: "pets.html",
-        subcategories: {}
-    },
-
-    "parents": {
-        title: "Parents",
-        url: "parents.html",
-        subcategories: {}
-    },
-
-    "creativity": {
-        title: "Creativity",
-        url: "creativity.html",
-        subcategories: {}
-    },
-
-    "music": {
-        title: "Music",
-        url: "music.html",
-        subcategories: {}
-    },
-
-    "games": {
-        title: "Games",
-        url: "games.html",
-        subcategories: {}
-    },
-
-    "nature": {
-        title: "Nature",
-        url: "nature.html",
-        subcategories: {}
-    },
-
     "travel": {
         title: "Travel",
         url: "travel.html",
@@ -295,6 +246,145 @@ window.frenDenCategories = {
 
         }
     },
+
+    "hobbies": {
+        title: "Hobbies & Interests",
+        url: "hobbies.html",
+        subcategories: {
+            "cinema-lovers": {
+                title: "Cinema Lovers",
+                description: "Meet film enthusiasts to discuss movies, directors, actors and cinema."
+            },
+            "reading-book-clubs": {
+                title: "Reading & Book Clubs",
+                description: "Find people to read, discuss books and join reading clubs together."
+            },
+            "cars-motorcycles": {
+                title: "Cars & Motorcycles",
+                description: "Connect with car and motorcycle enthusiasts interested in driving, repairs, maintenance and tuning."
+            },
+            "fishing": {
+                title: "Fishing",
+                description: "Find fishing partners and share your passion for fishing trips and techniques."
+            },
+            "collecting": {
+                title: "Collecting",
+                description: "Meet collectors and share your collections, discoveries and interests."
+            },
+            "knitting-sewing": {
+                title: "Knitting & Sewing",
+                description: "Connect with people interested in knitting, sewing, embroidery and textile crafts."
+            },
+            "gardening-plants": {
+                title: "Gardening & Plants",
+                description: "Connect with people interested in gardening, houseplants and growing things."
+            },
+            "woodworking-diy": {
+                title: "Woodworking & DIY",
+                description: "Meet people interested in woodworking, furniture making, restoration and DIY projects."
+            },
+            "cooking-baking": {
+                title: "Cooking & Baking",
+                description: "Share recipes, cooking ideas and baking experiences with other food enthusiasts."
+            },
+            "astronomy-stargazing": {
+                title: "Astronomy & Stargazing",
+                description: "Find people to explore astronomy, observe the stars and discover the night sky."
+            },
+            "photography": {
+                title: "Photography",
+                description: "Meet photography enthusiasts to share ideas, techniques and creative projects."
+            },
+            "puzzles-brain-teasers": {
+                title: "Puzzles & Brain Teasers",
+                description: "Find people who enjoy puzzles, riddles and challenging brain teasers."
+            },
+            "model-making-miniatures": {
+                title: "Model Making & Miniatures",
+                description: "Connect with people interested in building models, miniatures and detailed creations."
+            },
+            "pottery-ceramics": {
+                title: "Pottery & Ceramics",
+                description: "Meet people interested in pottery, ceramics, clay modelling and handmade creations."
+            },
+            "genealogy-family-history": {
+                title: "Genealogy & Family History",
+                description: "Meet people interested in family trees, genealogy and discovering family history."
+            },
+            "antiques-vintage": {
+                title: "Antiques & Vintage",
+                description: "Share an interest in antiques, vintage objects and historical finds."
+            },
+            "magic-tricks": {
+                title: "Magic & Tricks",
+                description: "Connect with people interested in magic tricks, illusions and performing."
+            },
+            "geography-maps": {
+                title: "Geography & Maps",
+                description: "Explore maps, geography and interesting places with like-minded people."
+            },
+            "rc-models-drones": {
+                title: "RC Models & Drones",
+                description: "Meet enthusiasts interested in remote-controlled models, drones and flying."
+            },
+            "other-hobbies": {
+                title: "Other Hobbies",
+                description: "Discover other hobbies and connect with people who share your interests."
+            }
+        }
+    },
+
+
+
+    "food": {
+        title: "Food",
+        url: "food.html",
+        subcategories: {}
+    },
+
+    "talk": {
+        title: "Talk",
+        url: "talk.html",
+        subcategories: {}
+    },
+
+    "pets": {
+        title: "Pets",
+        url: "pets.html",
+        subcategories: {}
+    },
+
+    "parents": {
+        title: "Parents",
+        url: "parents.html",
+        subcategories: {}
+    },
+
+    "creativity": {
+        title: "Creativity",
+        url: "creativity.html",
+        subcategories: {}
+    },
+
+    "music": {
+        title: "Music",
+        url: "music.html",
+        subcategories: {}
+    },
+
+    "games": {
+        title: "Games",
+        url: "games.html",
+        subcategories: {}
+    },
+
+    "nature": {
+        title: "Nature",
+        url: "nature.html",
+        subcategories: {}
+    },
+
+
 
     "learning": {
         title: "Learning & Knowledge",
