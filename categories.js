@@ -400,6 +400,10 @@ window.frenDenCategories = {
                 title: "Healthy Eating",
                 description: "Discover nutritious meals, healthy food spots and new ideas for balanced eating."
             },
+            "food-blogging-reviews": {
+                title: "Food Blogging & Reviews",
+                description: "Meet people who enjoy food blogging, reviewing restaurants, photographing dishes and sharing culinary experiences."
+            },
             "other-food-interests": {
                 title: "Other Food Interests",
                 description: "Connect with people who share other food-related interests."
