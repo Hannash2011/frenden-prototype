@@ -230,7 +230,91 @@ window.frenDenCategoryUsers = {
     "volunteering/social-initiatives": [
         "lucas", "ethan", "nina", "alex", "lily"
     ]
+    ,
 
+    // HOBBIES & INTERESTS
 
+    "hobbies/cinema-lovers": [
+        "anna", "emma", "lucas", "olivia", "daniel"
+    ],
+
+    "hobbies/cosplay": [
+        "clara", "lily", "mia", "sofia", "ethan"
+    ],
+
+    "hobbies/reading-book-clubs": [
+        "olivia", "anna", "clara", "emma", "nina"
+    ],
+
+    "hobbies/cars-motorcycles": [
+        "lucas", "daniel", "alex", "ethan", "noah"
+    ],
+
+    "hobbies/fishing": [
+        "noah", "alex", "daniel", "nina", "ethan"
+    ],
+
+    "hobbies/collecting": [
+        "clara", "lucas", "olivia", "ethan", "mia"
+    ],
+
+    "hobbies/knitting-sewing": [
+        "lily", "emma", "sofia", "clara", "anna"
+    ],
+
+    "hobbies/gardening-plants": [
+        "mia", "olivia", "nina", "anna", "clara"
+    ],
+
+    "hobbies/woodworking-diy": [
+        "daniel", "lucas", "alex", "noah", "ethan"
+    ],
+
+    "hobbies/cooking-baking": [
+        "emma", "lily", "sofia", "olivia", "mia"
+    ],
+
+    "hobbies/astronomy-stargazing": [
+        "ethan", "noah", "alex", "daniel", "nina"
+    ],
+
+    "hobbies/photography": [
+        "mia", "alex", "clara", "nina", "lucas"
+    ],
+
+    "hobbies/puzzles-brain-teasers": [
+        "daniel", "olivia", "ethan", "emma", "noah"
+    ],
+
+    "hobbies/model-making-miniatures": [
+        "lucas", "ethan", "alex", "daniel", "clara"
+    ],
+
+    "hobbies/pottery-ceramics": [
+        "mia", "lily", "sofia", "clara", "emma"
+    ],
+
+    "hobbies/genealogy-family-history": [
+        "anna", "olivia", "nina", "daniel", "sofia"
+    ],
+
+    "hobbies/antiques-vintage": [
+        "olivia", "clara", "anna", "lucas", "nina"
+    ],
+
+    "hobbies/magic-tricks": [
+        "ethan", "lucas", "daniel", "alex", "lily"
+    ],
+
+    "hobbies/geography-maps": [
+        "noah", "alex", "ethan", "anna", "mia"
+    ],
+
+    "hobbies/rc-models-drones": [
+        "lucas", "daniel", "noah", "ethan", "alex"
+    ],
+
+    "hobbies/other-hobbies": [
+        "sofia", "emma", "mia", "nina", "lily"
+    ]
 };
-
