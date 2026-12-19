@@ -343,8 +343,71 @@ window.frenDenCategories = {
     "food": {
         title: "Food",
         url: "food.html",
-        subcategories: {}
+        subcategories: {
+            "restaurant-meetups": {
+                title: "Restaurant Meetups",
+                description: "Find people to discover restaurants, try new places and enjoy meals together."
+            },
+            "bbq-grilling": {
+                title: "BBQ & Grilling",
+                description: "Meet people who enjoy barbecues, outdoor grilling and cooking together."
+            },
+            "food-festivals-events": {
+                title: "Food Festivals & Events",
+                description: "Find company for food festivals, culinary fairs and food-related events."
+            },
+            "food-experiences-tastings": {
+                title: "Food Experiences & Tastings",
+                description: "Discover food tastings, culinary experiences and new flavours together."
+            },
+            "street-food": {
+                title: "Street Food",
+                description: "Explore street food, food trucks and casual food spots with others."
+            },
+            "food-markets": {
+                title: "Food Markets",
+                description: "Visit food markets, farmers' markets and local food stalls together."
+            },
+            "desserts-sweet-treats": {
+                title: "Desserts & Sweet Treats",
+                description: "Find people to explore bakeries, dessert cafés, cakes and sweet treats."
+            },
+            "coffee-pastries": {
+                title: "Coffee & Pastries",
+                description: "Enjoy coffee, pastries and freshly baked treats with good company."
+            },
+            "vegetarian-vegan-food": {
+                title: "Vegetarian & Vegan Food",
+                description: "Discover vegetarian and vegan restaurants, dishes and food experiences."
+            },
+            "brunch-breakfast": {
+                title: "Brunch & Breakfast",
+                description: "Find company for breakfast, brunch and relaxed morning meals."
+            },
+            "international-cuisine": {
+                title: "International Cuisine",
+                description: "Explore cuisines from around the world and discover authentic dishes together."
+            },
+            "seafood-lovers": {
+                title: "Seafood Lovers",
+                description: "Meet people who enjoy seafood, fish dishes and discovering seafood restaurants."
+            },
+            "cooking-classes": {
+                title: "Cooking Classes",
+                description: "Find people to join cooking classes, learn new techniques and prepare dishes together."
+            },
+            "healthy-eating": {
+                title: "Healthy Eating",
+                description: "Discover nutritious meals, healthy food spots and new ideas for balanced eating."
+            },
+            "other-food-interests": {
+                title: "Other Food Interests",
+                description: "Connect with people who share other food-related interests."
+            }
+        }
     },
+
+
 
     "talk": {
         title: "Talk",
