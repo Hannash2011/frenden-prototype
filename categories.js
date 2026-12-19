@@ -255,6 +255,10 @@ window.frenDenCategories = {
                 title: "Cinema Lovers",
                 description: "Meet film enthusiasts to discuss movies, directors, actors and cinema."
             },
+            "cosplay": {
+                title: "Cosplay",
+                description: "Connect with cosplay enthusiasts interested in costume making, character transformation, conventions and cosplay events."
+            },
             "reading-book-clubs": {
                 title: "Reading & Book Clubs",
                 description: "Find people to read, discuss books and join reading clubs together."
