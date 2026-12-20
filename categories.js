@@ -475,6 +475,12 @@ window.frenDenCategories = {
                 title: "Small & Exotic Pets",
                 description: "Connect with owners of rabbits, rodents, reptiles and other unusual pets."
             },
+
+            "fish-aquarium-lovers": {
+                title: "Fish & Aquarium Lovers",
+                description: "Connect with aquarium enthusiasts, share experiences about fishkeeping, aquarium setups and aquatic life."
+            },
+
             "bird-owners": {
                 title: "Bird Owners",
                 description: "Meet people who keep birds and share experiences about their care."
