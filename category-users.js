@@ -316,5 +316,72 @@ window.frenDenCategoryUsers = {
 
     "hobbies/other-hobbies": [
         "sofia", "emma", "mia", "nina", "lily"
+    ],
+
+    // FOOD
+
+    "food/restaurant-meetups": [
+        "anna", "emma", "lucas", "sofia", "daniel"
+    ],
+
+    "food/bbq-grilling": [
+        "daniel", "lucas", "noah", "alex", "ethan"
+    ],
+
+    "food/food-festivals-events": [
+        "mia", "clara", "lily", "sofia", "olivia"
+    ],
+
+    "food/food-experiences-tastings": [
+        "olivia", "anna", "clara", "emma", "mia"
+    ],
+
+    "food/street-food": [
+        "lucas", "daniel", "alex", "nina", "ethan"
+    ],
+
+    "food/food-markets": [
+        "emma", "clara", "lily", "olivia", "anna"
+    ],
+
+    "food/desserts-sweet-treats": [
+        "lily", "sofia", "emma", "clara", "mia"
+    ],
+
+    "food/coffee-pastries": [
+        "anna", "emma", "olivia", "clara", "sofia"
+    ],
+
+    "food/vegetarian-vegan-food": [
+        "mia", "olivia", "nina", "anna", "clara"
+    ],
+
+    "food/brunch-breakfast": [
+        "anna", "emma", "olivia", "lucas", "sofia"
+    ],
+
+    "food/international-cuisine": [
+        "lucas", "daniel", "sofia", "nina", "ethan"
+    ],
+
+    "food/seafood-lovers": [
+        "noah", "alex", "daniel", "nina", "mia"
+    ],
+
+    "food/cooking-classes": [
+        "emma", "lily", "sofia", "clara", "olivia"
+    ],
+
+    "food/healthy-eating": [
+        "anna", "mia", "olivia", "emma", "nina"
+    ],
+
+    "food/other-food-interests": [
+        "daniel", "lucas", "ethan", "alex", "lily"
+    ],
+
+    "food/food-blogging-reviews": [
+        "clara", "mia", "olivia", "emma", "sofia"
     ]
 };
+
