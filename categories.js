@@ -422,8 +422,90 @@ window.frenDenCategories = {
     "pets": {
         title: "Pets",
         url: "pets.html",
-        subcategories: {}
+        subcategories: {
+            "pet-walks-outings": {
+                title: "Pet Walks & Outings",
+                description: "Find people to enjoy walks, outdoor activities and outings with their pets."
+            },
+            "dog-owners": {
+                title: "Dog Owners",
+                description: "Meet other dog owners, share experiences and spend time together."
+            },
+            "cat-owners": {
+                title: "Cat Owners",
+                description: "Connect with other cat owners and share stories, advice and experiences."
+            },
+            "puppies-kittens": {
+                title: "Puppies & Kittens",
+                description: "Meet people raising puppies and kittens and share the joys and challenges."
+            },
+            "pet-playdates": {
+                title: "Pet Playdates",
+                description: "Arrange friendly meetups where pets can play and socialise."
+            },
+            "dog-training": {
+                title: "Dog Training",
+                description: "Find company for dog training, practice sessions and learning new skills."
+            },
+            "pet-training-behaviour": {
+                title: "Pet Training & Behaviour",
+                description: "Exchange experiences and advice about training and understanding different pets."
+            },
+            "pet-sports-activities": {
+                title: "Pet Sports & Activities",
+                description: "Discover agility, outdoor activities and sports to enjoy with pets."
+            },
+            "pet-friendly-places": {
+                title: "Pet-Friendly Places",
+                description: "Find people to explore cafés, parks and other places that welcome pets."
+            },
+            "pet-care-grooming": {
+                title: "Pet Care & Grooming",
+                description: "Share tips and experiences about grooming, hygiene and everyday pet care."
+            },
+            "pet-health-wellbeing": {
+                title: "Pet Health & Wellbeing",
+                description: "Connect with people interested in pet health, wellbeing and responsible care."
+            },
+            "pet-adoption-rescue": {
+                title: "Pet Adoption & Rescue",
+                description: "Meet people involved in pet adoption, fostering and animal rescue."
+            },
+            "small-exotic-pets": {
+                title: "Small & Exotic Pets",
+                description: "Connect with owners of rabbits, rodents, reptiles and other unusual pets."
+            },
+            "bird-owners": {
+                title: "Bird Owners",
+                description: "Meet people who keep birds and share experiences about their care."
+            },
+            "horse-owners-riding": {
+                title: "Horse Owners & Riding",
+                description: "Connect with horse owners and people interested in riding and equestrian activities."
+            },
+            "pet-photography": {
+                title: "Pet Photography",
+                description: "Find people who enjoy photographing pets and capturing animal moments."
+            },
+            "pet-friendly-travel": {
+                title: "Pet-Friendly Travel",
+                description: "Share ideas and find company for travelling with pets."
+            },
+            "wildlife-wild-animals": {
+                title: "Wildlife & Wild Animals",
+                description: "Connect with people interested in wildlife, observing wild animals and protecting nature."
+            },
+            "pet-communities-meetups": {
+                title: "Pet Communities & Meetups",
+                description: "Join local pet communities, meet other animal lovers and organise group activities."
+            },
+            "other-pets-animals": {
+                title: "Other Pets & Animals",
+                description: "Connect with people who have other pets or share different animal-related interests."
+            }
+        }
     },
+
 
     "parents": {
         title: "Parents",
