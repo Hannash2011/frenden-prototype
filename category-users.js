@@ -382,6 +382,92 @@ window.frenDenCategoryUsers = {
 
     "food/food-blogging-reviews": [
         "clara", "mia", "olivia", "emma", "sofia"
+    ],
+
+    // PETS
+
+    "pets/pet-walks-outings": [
+        "anna", "emma", "lucas", "noah", "mia"
+    ],
+
+    "pets/dog-owners": [
+        "daniel", "lucas", "noah", "alex", "ethan"
+    ],
+
+    "pets/cat-owners": [
+        "emma", "sofia", "clara", "lily", "nina"
+    ],
+
+    "pets/puppies-kittens": [
+        "anna", "mia", "olivia", "lily", "clara"
+    ],
+
+    "pets/pet-playdates": [
+        "lucas", "sofia", "emma", "noah", "alex"
+    ],
+
+    "pets/dog-training": [
+        "daniel", "ethan", "noah", "lucas", "nina"
+    ],
+
+    "pets/pet-training-behaviour": [
+        "anna", "clara", "mia", "daniel", "olivia"
+    ],
+
+    "pets/pet-sports-activities": [
+        "alex", "ethan", "lucas", "sofia", "noah"
+    ],
+
+    "pets/pet-friendly-places": [
+        "emma", "anna", "olivia", "nina", "mia"
+    ],
+
+    "pets/pet-care-grooming": [
+        "clara", "lily", "sofia", "emma", "daniel"
+    ],
+
+    "pets/pet-health-wellbeing": [
+        "mia", "anna", "nina", "olivia", "clara"
+    ],
+
+    "pets/pet-adoption-rescue": [
+        "sofia", "daniel", "lily", "emma", "alex"
+    ],
+
+    "pets/small-exotic-pets": [
+        "nina", "clara", "ethan", "mia", "lily"
+    ],
+
+    "pets/fish-aquarium-lovers": [
+        "noah", "alex", "ethan", "daniel", "lucas"
+    ],
+
+    "pets/bird-owners": [
+        "lily", "emma", "sofia", "nina", "anna"
+    ],
+
+    "pets/horse-owners-riding": [
+        "olivia", "daniel", "alex", "mia", "ethan"
+    ],
+
+    "pets/pet-photography": [
+        "clara", "olivia", "lily", "sofia", "anna"
+    ],
+
+    "pets/pet-friendly-travel": [
+        "lucas", "emma", "mia", "noah", "olivia"
+    ],
+
+    "pets/wildlife-wild-animals": [
+        "nina", "ethan", "daniel", "alex", "clara"
+    ],
+
+    "pets/pet-communities-meetups": [
+        "anna", "sofia", "lucas", "lily", "emma"
+    ],
+
+    "pets/other-pets-animals": [
+        "mia", "noah", "ethan", "olivia", "daniel"
     ]
 };
 
