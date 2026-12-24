@@ -468,6 +468,60 @@ window.frenDenCategoryUsers = {
 
     "pets/other-pets-animals": [
         "mia", "noah", "ethan", "olivia", "daniel"
+    ],
+
+    // PARENTS
+
+    "parents/baby-stroller-walks": [
+        "anna", "emma", "sofia", "mia", "clara"
+    ],
+
+    "parents/toddler-walks-playdates": [
+        "lucas", "daniel", "noah", "olivia", "lily"
+    ],
+
+    "parents/family-entertainment": [
+        "anna", "lucas", "mia", "noah", "olivia"
+    ],
+
+    "parents/learning-educational-activities": [
+        "emma", "clara", "daniel", "ethan", "sofia"
+    ],
+
+    "parents/theatres-museums-exhibitions": [
+        "olivia", "anna", "clara", "sofia", "lucas"
+    ],
+
+    "parents/family-sports-activities": [
+        "noah", "alex", "daniel", "mia", "ethan"
+    ],
+
+    "parents/family-trips-travel": [
+        "lucas", "anna", "olivia", "noah", "mia"
+    ],
+
+    "parents/creative-activities-workshops": [
+        "lily", "emma", "clara", "sofia", "mia"
+    ],
+
+    "parents/family-events-festivals": [
+        "sofia", "olivia", "emma", "lucas", "daniel"
+    ],
+
+    "parents/playdates-kids-meetups": [
+        "anna", "emma", "mia", "clara", "lily"
+    ],
+
+    "parents/parent-communities-meetups": [
+        "anna", "olivia", "clara", "emma", "sofia"
+    ],
+
+    "parents/parent-support-advice": [
+        "emma", "anna", "mia", "clara", "olivia"
+    ],
+
+    "parents/other-parents-activities": [
+        "daniel", "sofia", "lucas", "nina", "ethan"
     ]
-};
+
 

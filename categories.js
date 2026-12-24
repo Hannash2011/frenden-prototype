@@ -521,6 +521,17 @@ window.frenDenCategories = {
                 title: "Walks with Kids",
                 description: "Find parents for walks and outdoor activities with children."
             },
+
+            "baby-stroller-walks": {
+                title: "Baby Stroller Walks (0–12 months)",
+                description: "Meet parents for stroller walks and outdoor time with babies."
+            },
+
+            "toddler-walks-playdates": {
+                title: "Toddler Walks & Playdates (1–3 years)",
+                description: "Find families for playground visits, walks and playdates with toddlers."
+            },
+
             "family-entertainment": {
                 title: "Family Entertainment",
                 description: "Discover amusement parks, water parks, playgrounds and family entertainment."
