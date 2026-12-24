@@ -516,8 +516,59 @@ window.frenDenCategories = {
     "parents": {
         title: "Parents",
         url: "parents.html",
-        subcategories: {}
+        subcategories: {
+            "walks-with-kids": {
+                title: "Walks with Kids",
+                description: "Find parents for walks and outdoor activities with children."
+            },
+            "family-entertainment": {
+                title: "Family Entertainment",
+                description: "Discover amusement parks, water parks, playgrounds and family entertainment."
+            },
+            "learning-educational-activities": {
+                title: "Learning & Educational Activities",
+                description: "Find families for educational activities, classes and learning experiences."
+            },
+            "theatres-museums-exhibitions": {
+                title: "Theatres, Museums & Exhibitions",
+                description: "Visit theatres, museums and exhibitions with other families."
+            },
+            "family-sports-activities": {
+                title: "Family Sports & Activities",
+                description: "Find families for swimming, cycling and other sports activities."
+            },
+            "family-trips-travel": {
+                title: "Family Trips & Travel",
+                description: "Meet families for trips, holidays and travel with children."
+            },
+            "creative-activities-workshops": {
+                title: "Creative Activities & Workshops",
+                description: "Join creative classes, workshops and artistic activities with children."
+            },
+            "family-events-festivals": {
+                title: "Family Events & Festivals",
+                description: "Find family-friendly events, festivals and local celebrations."
+            },
+            "playdates-kids-meetups": {
+                title: "Playdates & Kids Meetups",
+                description: "Arrange playdates and meetups for children and parents."
+            },
+            "parent-communities-meetups": {
+                title: "Parent Communities & Meetups",
+                description: "Connect with other parents, build friendships and share experiences."
+            },
+            "parent-support-advice": {
+                title: "Parent Support & Advice",
+                description: "Share parenting experiences, ask questions and support one another."
+            },
+            "other-parents-activities": {
+                title: "Other Parents' Activities",
+                description: "Discover and share other activities and interests for parents and families."
+            }
+        }
     },
+
+
 
     "creativity": {
         title: "Creativity",
