@@ -524,4 +524,5 @@ window.frenDenCategoryUsers = {
         "daniel", "sofia", "lucas", "nina", "ethan"
     ]
 
+};
 
